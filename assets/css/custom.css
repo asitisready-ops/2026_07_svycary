@@ -1045,3 +1045,52 @@ body,
     display: block;
     line-height: 0;
 }
+
+/* Navigace Předchozí / Následující aktualita (generuje nastroje/aktuality_navigace.py) */
+.ws-news-nav .col-sm-6{ margin-bottom: 16px; }
+.ws-news-nav-card{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    height: 100%;
+    padding: 18px 20px;
+    background-color: #fff;
+    border: 1px solid var(--wsc-border);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(19, 42, 19, 0.08);
+    transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.ws-news-nav-card:hover, .ws-news-nav-card:focus{
+    text-decoration: none;
+    border-color: var(--wsc-accent);
+    box-shadow: 0 10px 28px rgba(19, 42, 19, 0.14);
+    transform: translateY(-2px);
+}
+.ws-news-nav-next{ flex-direction: row-reverse; text-align: right; }
+.ws-news-nav-img{
+    flex: 0 0 auto;
+    width: 96px;
+    height: 72px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.ws-news-nav-text{ display: block; min-width: 0; }
+.ws-news-nav-label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--wsc-accent-dark);
+}
+.ws-news-nav-title{
+    display: block;
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--wsc-green-dark);
+}
+@media (max-width: 767px){
+    .ws-news-nav-card{ padding: 14px 16px; }
+    .ws-news-nav-img{ width: 72px; height: 56px; }
+}
